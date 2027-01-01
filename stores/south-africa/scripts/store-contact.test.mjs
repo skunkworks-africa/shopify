@@ -3,10 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 
-const source = readFileSync('assets/skunkworks-contact.js', 'utf8');
-const markup = readFileSync('sections/skunkworks-contact.liquid', 'utf8');
+const source = readFileSync(new URL('../assets/skunkworks-contact.js', import.meta.url), 'utf8');
+const markup = readFileSync(new URL('../sections/skunkworks-contact.liquid', import.meta.url), 'utf8');
 test('standalone contact template, native delivery and the Sales notification contract', () => {
-  const template = JSON.parse(readFileSync('templates/page.contact.json', 'utf8'));
+  const template = JSON.parse(readFileSync(new URL('../templates/page.contact.json', import.meta.url), 'utf8'));
   assert.equal(template.sections.main.type, 'skunkworks-contact');
   assert.match(markup, /form 'contact', id: form_id/);
   assert.match(markup, /form\.posted_successfully\?/);
