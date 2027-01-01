@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "main": {
+      "type": "skunkworks-contact",
+      "settings": {
+        "heading": "Contact sales",
+        "intro": "Ask for a quote, check product availability or get help with an order. Our sales team will reply by email.",
+        "phone": "+27 68 649 3591",
+        "whatsapp": "https://wa.me/27686493591"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
